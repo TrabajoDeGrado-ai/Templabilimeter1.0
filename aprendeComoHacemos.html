@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explicación del procedimiento y la norma ASTM A255-20a utilizada en el software Templabilimeter para el cálculo de la templabilidad de los aceros.">
+    <meta name="keywords" content="ASTM A255, templabilidad, ensayo Jominy, diámetro ideal, tratamientos térmicos">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/aprende.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Aprende cómo lo hacemos | Templabilimeter</title>
+</head>
+
+<body>
+
+<nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+<div class="contenido-principal">
+
+    <h1>Aprende cómo lo hacemos</h1>
+
+    <p>
+        Este apartado tiene como objetivo explicar de manera clara y estructurada el
+        <strong>fundamento normativo</strong> y el <strong>procedimiento aplicado</strong> en el
+        software <strong>Templabilimeter</strong> para la estimación de la templabilidad de los aceros,
+        siguiendo los lineamientos de la norma <strong>ASTM A255-20a</strong>.
+    </p>
+
+    <h2>📘 ¿Qué es la templabilidad?</h2>
+    <p>
+        La templabilidad es la capacidad de un acero para formar martensita a determinada profundidad
+        cuando es sometido a un tratamiento térmico de temple. A diferencia de la dureza, la templabilidad
+        no depende únicamente de la velocidad de enfriamiento, sino también de la composición química y
+        del tamaño de grano austenítico.
+    </p>
+
+    <h2>📏 Norma ASTM A255-20a</h2>
+    <p>
+        La norma ASTM A255-20a establece los procedimientos estandarizados para evaluar la templabilidad
+        de los aceros mediante el <strong>ensayo Jominy de extremo templado</strong> y mediante el
+        <strong>cálculo del diámetro ideal (Di)</strong>. Esta norma es ampliamente utilizada en el diseño
+        y control de tratamientos térmicos industriales.
+    </p>
+
+    <h2>🔥 Ensayo Jominy</h2>
+    <p>
+        El ensayo Jominy consiste en calentar una probeta cilíndrica hasta la temperatura de austenización
+        y templar uno de sus extremos mediante un chorro de agua. Esto genera un gradiente de velocidad de
+        enfriamiento a lo largo de la probeta, permitiendo evaluar la variación de dureza en función de la
+        distancia al extremo templado.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_1.jpg" alt="Esquema del ensayo Jominy">
+        <p class="pie-figura">
+            Esquema general del ensayo Jominy según la norma ASTM A255-20a.
+        </p>
+    </div>
+
+    <h2>📐 Diámetro ideal (Di)</h2>
+    <p>
+        El diámetro ideal (Di) representa el diámetro de una barra que, al ser templada en condiciones
+        ideales, alcanza una estructura completamente martensítica en el centro. Este parámetro permite
+        cuantificar la templabilidad de un acero de manera comparativa.
+    </p>
+
+    <h2>🧮 ¿Cómo calcula Templabilimeter la templabilidad?</h2>
+    <p>
+        El software implementa el método del diámetro ideal definido en la norma ASTM A255-20a, utilizando
+        factores multiplicativos asociados a cada elemento de aleación presente en el acero. A partir de
+        la composición química ingresada o de los datos experimentales del ensayo Jominy, el software
+        realiza los siguientes pasos:
+    </p>
+
+    <ul>
+        <li>Validación de los rangos de composición química según la norma.</li>
+        <li>Cálculo de los factores de templabilidad por elemento aleante.</li>
+        <li>Determinación del diámetro ideal (Di).</li>
+        <li>Estimación del perfil de dureza y curva Jominy.</li>
+        <li>Comparación con resultados experimentales cuando están disponibles.</li>
+    </ul>
+
+    <h2>🧠 Enfoque del software</h2>
+    <p>
+        Templabilimeter no utiliza simulaciones termodinámicas complejas, sino que se basa en la correcta
+        implementación del modelo normativo, lo que permite obtener resultados confiables de forma rápida
+        y reproducible. Este enfoque lo convierte en una herramienta especialmente útil para fines
+        educativos y de apoyo al diseño de tratamientos térmicos.
+    </p>
+
+</div>
+
+</body>
+</html>

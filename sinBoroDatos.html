@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset='UTF-8'/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página web para el cálculo de la templabilidad, utilizando la norma ASTM A255 20a, se utilizará la composición del acero y el programa mostrará el diagrama TT más parecido a la composición dada.">
+    <meta name="keywords" content="tratamientos térmicos, ingeniería, metalúrgica, programación, desarrollo, ensayo Jominy, templabilidad, temple, composición química">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="cache-control" content="no-cache">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/sinBoroDatos.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <title>Templabilimeter</title>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+    
+    
+    <header class="encabezado">
+        <h1>TEMPLABILIMETER</h1>
+    </header>
+    <main>
+        <div class="Pedir-datos">
+            <p>A continuación, podrá ingresar la composición química del acero en estudio, lo que permitirá calcular el Di (diámetro ideal para acero sin boro) y construir la curva Jominy para ese acero.</p>
+            <form action="" class="Formulario-Composicion">
+                <!-- Se usa el atributo autocomplete para facilitar la experiencia -->
+                <input class="contenedor" type="number" step="0.01" name="Carbono" placeholder="Contenido en C" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Manganeso" placeholder="Contenido en Mn" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Silicio" placeholder="Contenido en Si" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Niquel" placeholder="Contenido en Ni" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Cromo" placeholder="Contenido en Cr" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Molibdeno" placeholder="Contenido en Mo" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Cobre" placeholder="Contenido en Cu" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Vanadio" placeholder="Contenido en Va" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="Zirconio" placeholder="Contenido en Zr" autocomplete="off">
+            </form>
+            <button class="boton" type="button">Calcular</button>
+        </div>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="sinBoroScript/1main.js"></script>
+    <script type="module" src="sinBoroScript/1avalidacionDatos.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manual de uso del software Templabilimeter. Guía para la correcta introducción de datos y navegación del sistema.">
+    <meta name="keywords" content="Templabilimeter, ayuda, manual de usuario, ASTM A255, templabilidad">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/ayuda.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Ayuda | Templabilimeter</title>
+</head>
+
+<body>
+
+<nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+
+<div class="contenido-principal">
+
+    <h1>Ayuda y manual de uso</h1>
+
+    <p>
+        Este apartado describe el funcionamiento general del software <strong>Templabilimeter</strong>,
+        proporcionando al usuario una guía clara para la correcta introducción de datos, navegación del
+        sistema e interpretación de los resultados obtenidos.
+    </p>
+
+    <h2>🧭 Navegación general del software</h2>
+    <p>
+        La navegación en Templabilimeter se realiza mediante la barra superior, la cual organiza las
+        funcionalidades del software en módulos claramente definidos. Cada módulo cumple una función
+        específica dentro del proceso de evaluación de la templabilidad.
+    </p>
+
+    <ul>
+        <li><strong>Datos de laboratorio:</strong> permite ingresar durezas obtenidas experimentalmente en el ensayo Jominy.</li>
+        <li><strong>Templabilidad:</strong> cálculo del diámetro ideal a partir de la composición química, con y sin boro.</li>
+        <li><strong>Validación experimental:</strong> comparación entre resultados experimentales y calculados.</li>
+        <li><strong>Aprende cómo lo hacemos:</strong> fundamentos normativos y procedimiento aplicado.</li>
+        <li><strong>Ayuda:</strong> guía de uso del software.</li>
+    </ul>
+
+    <h2>⌨️ Ingreso de datos numéricos</h2>
+    <p>
+        El software permite ingresar valores numéricos utilizando tanto el <strong>punto (.)</strong>
+        como la <strong>coma (,)</strong> como separador decimal. Internamente, Templabilimeter reconoce
+        ambos formatos y los convierte automáticamente, facilitando su uso en diferentes configuraciones
+        regionales.
+    </p>
+
+    <p>
+        Adicionalmente, los campos que no sean requeridos para un cálculo específico pueden dejarse
+        en blanco sin generar errores, ya que el sistema identifica automáticamente los datos necesarios
+        según el módulo seleccionado.
+    </p>
+
+    <h2>📐 Rangos y tolerancias normativas</h2>
+    <p>
+        Los valores ingresados por el usuario son verificados internamente con base en los rangos
+        establecidos en la norma <strong>ASTM A255-20a</strong>. El software contempla pequeñas tolerancias
+        numéricas que permiten el procesamiento de datos cercanos a los límites normativos, sin afectar
+        la validez de los resultados.
+    </p>
+
+    <p>
+        Cuando un valor se encuentra fuera de los rangos permitidos, el software informa al usuario y
+        evita realizar cálculos que puedan conducir a resultados incorrectos o no normativos.
+    </p>
+
+    <h2>📊 Interpretación de resultados</h2>
+    <p>
+        Una vez ingresados los datos y ejecutado el cálculo, Templabilimeter presenta los resultados de
+        forma gráfica y numérica. El usuario puede visualizar el diámetro ideal calculado, el perfil de
+        dureza estimado y la curva Jominy correspondiente.
+    </p>
+
+    <h2>⚠️ Recomendaciones de uso</h2>
+    <ul>
+        <li>Verificar que la composición química esté expresada en porcentaje en peso.</li>
+        <li>Asegurar que los datos de dureza correspondan al ensayo Jominy normalizado.</li>
+        <li>Utilizar valores promedio cuando se disponga de múltiples mediciones experimentales.</li>
+        <li>Consultar el apartado “Aprende cómo lo hacemos” para comprender el fundamento del cálculo.</li>
+    </ul>
+
+    <h2>✅ Alcance del software</h2>
+    <p>
+        Templabilimeter ha sido desarrollado como una herramienta educativa y de apoyo técnico,
+        orientada a la comprensión de la templabilidad de los aceros. Si bien reproduce fielmente
+        los procedimientos normativos, los resultados obtenidos deben interpretarse dentro del
+        contexto del diseño metalúrgico y las condiciones reales de tratamiento térmico.
+    </p>
+
+</div>
+
+</body>
+</html>

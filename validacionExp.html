@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Validación experimental del software Templabilimeter mediante comparación con resultados reales del ensayo Jominy según la norma ASTM A255-20a.">
+    <meta name="keywords" content="templabilidad, ensayo Jominy, validación experimental, ASTM A255, tratamientos térmicos">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/validacion.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Validación Experimental | Templabilimeter</title>
+</head>
+
+<body>
+
+<nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+
+<div class="contenido-principal">
+    <h1>Validación Experimental</h1>
+
+    <p>
+        La validación experimental del software <strong>Templabilimeter</strong> se realizó mediante la
+        comparación directa entre los resultados obtenidos experimental y teoricamente en el laboratorio y los valores
+        calculados por el software, siguiendo estrictamente la norma <strong>ASTM A255-20a</strong>.
+    </p>
+
+    <h2>🔬 Metodología de validación</h2>
+    <p>
+        Se seleccionaron cinco aceros comerciales, los cuales fueron sometidos al ensayo Jominy bajo
+        condiciones controladas. A partir de los perfiles de dureza obtenidos, se calculó el
+        <strong>diámetro ideal (Di)</strong> de forma manual y mediante el software.
+    </p>
+
+    <ul>
+        <a>AISI SAE 1045 -</a>
+        <a>AISI SAE 4140 -</a>
+        <a>AISI O1 -</a>
+        <a>ASTM A706 -</a>
+        <a>Acero PDR </a>
+    </ul>
+    
+
+    <h2>📊 Comparación de la templabilidad experimental</h2>
+    <p>
+        En la siguiente figura se muestra la comparación entre los valores de templabilidad obtenidos
+        mediante el cálculo manual y los calculados por el software, observándose una alta concordancia
+        entre ambos métodos.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_16.png" alt="Comparación de templabilidad experimental">
+        <p class="pie-figura">
+            Comparación de la templabilidad experimental calculada manualmente y con Templabilimeter.
+        </p>
+    </div>
+
+    <h2>📉 Análisis del error relativo</h2>
+    <p>
+        En la siguiente figura se presenta el porcentaje de error relativo asociado al cálculo del
+        diámetro ideal, el cual se mantiene dentro de márgenes aceptables, validando la confiabilidad
+        del software.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_17.png" alt="Error relativo del cálculo de templabilidad">
+        <p class="pie-figura">
+            Comparación del porcentaje de error relativo para el cálculo de la templabilidad experimental.
+        </p>
+    </div>
+    <h2>🧬 Composición química utilizada en la validación teórica</h2>
+    <p>
+        La siguiente tabla muestra las composiciones químicas propuestas para cada acero,
+        las cuales fueron empleadas como datos de entrada tanto para el cálculo manual como para
+        el procesamiento en el software.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_18.png" alt="Composición química de los aceros analizados">
+        <p class="pie-figura">
+            Composición química de los aceros utilizados en la validación teórica del
+            software Templabilimeter.
+        </p>
+    </div>
+
+    <h2>📊 Comparación del diámetro ideal teórico</h2>
+    <p>
+        En la siguiente figura se presenta la comparación entre los valores del diámetro ideal
+        calculados manualmente a partir de la composición química propuesta y aquellos obtenidos
+        mediante el software Templabilimeter.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_19.png" alt="Comparación del diámetro ideal teórico">
+        <p class="pie-figura">
+            Comparación del diámetro ideal (Di) teórico calculado manualmente y mediante
+            el software Templabilimeter a partir de la composición química de los aceros analizados.
+        </p>
+   
+    </div>
+    <h2>📉 Análisis del error relativo en la validación teórica</h2>
+    <p>
+        En la siguiente figura se presenta el porcentaje de error relativo asociado al cálculo
+        del diámetro ideal teórico, evidenciándose que las diferencias entre el cálculo manual y el
+        realizado por el software se mantienen dentro de márgenes aceptables.
+    </p>
+
+    <div class="figura">
+        <img src="Imagenes/figura_20.png" alt="Error relativo del diámetro ideal teórico">
+        <p class="pie-figura">
+            Porcentaje de error relativo en el cálculo del diámetro ideal teórico a partir
+            de la composición química de los aceros analizados.
+        </p>
+    </div>
+
+    <h2>✅ Conclusiones de la validación</h2>
+    <p>
+        Los resultados obtenidos demuestran que <strong>Templabilimeter</strong> reproduce de forma
+        confiable los resultados experimentales del ensayo Jominy, constituyéndose como una herramienta
+        didáctica y técnica válida para el estudio de la templabilidad de los aceros.
+    </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,303 @@
+/* =========================
+   Reset Básico
+   ========================= */
+   * {
+    box-sizing: border-box; /* Incluye el borde y el padding en el tamaño total de cada elemento */
+}
+
+/* =========================
+   Estilo General del Body
+   ========================= */
+/* Configura la fuente, color de texto y fondo de la página */
+body {
+    margin: 0; /* Elimina márgenes por defecto */
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('../Imagenes/fondo.png'); /* Imagen de fondo */
+    background-size: cover; /* La imagen cubre toda la pantalla */
+    background-repeat: no-repeat; /* No se repite la imagen */
+    background-attachment: fixed; /* Fondo fijo al hacer scroll */
+
+    
+    
+}    /* Estilo del contenedor principal de navegación */
+  nav {
+    background-color: #e26709;  /* Color rojo naranja para el fondo */
+    display: flex;              /* Distribuye los elementos horizontalmente */
+    align-items: center;        /* Centra verticalmente los elementos */
+    padding: 0.5em 1em;         /* Espaciado interno: arriba/abajo 0.5em, lados 1em */
+  }
+  
+  /* Estilo base de cada enlace dentro del menú */
+  nav a {
+    color: white;              /* Texto blanco */
+    text-decoration: none;      /* Quita el subrayado */
+    margin: 0 1em;              /* Espacio horizontal entre enlaces */
+    font-weight: 500;           /* Peso medio del texto */
+    transition: color 0.3s ease;/* Transición suave cuando cambia de color */
+    padding: 0.5em;             /* Espacio interno para mejor clicabilidad */
+    display: block;             /* Hace que cada <a> se comporte como bloque */
+    position: relative;         /* Necesario para posicionar submenús */
+  }
+  
+  /* Efecto al pasar el mouse: cambia a color dorado */
+  nav a:hover {
+    color: #ffc107;
+  }
+  
+  /* Estilo para la caja que actúa como logo o inicio */
+  .logo {
+    background-color: white;     /* Le da fondo blanco al logo */
+    border-radius: 1em;          /* Bordes redondeados para estética */
+    margin-right: 2em;           /* Espacio entre el logo y las demás opciones */
+    padding: 0.2em;               /* Menos espacio interno */             /* Espacio interno */
+    display: flex;               /* Para alinear correctamente la imagen */
+    align-items: center;         /* Centra verticalmente la imagen */
+  }
+  
+  /* Estilo para la imagen .ico del logo */
+  .logo img {
+    height: 50px;                /* Tamaño del ícono */
+    width: 50px;                 /* Forzamos a que sea cuadrado */
+    border-radius: 50%;          /* Lo convierte en círculo */
+    display: block;              /* Elimina márgenes extra */
+    object-fit: cover;           /* Corta las partes que sobren para que se vea centrado */
+              /* Elimina espacios innecesarios alrededor */
+  }
+  
+  /* Agrupa un enlace principal que tendrá submenús */
+  .dropdown {
+    position: relative;          /* Para posicionar correctamente el submenú */
+  }
+  
+  /* Estilo del contenedor de submenús */
+  .dropdown-menu {
+    display: none;               /* Oculto por defecto */
+    margin: 0px;
+    position: absolute;          /* Aparece flotando debajo del enlace */
+    background-color: #ad5804;   /* naranja más oscuro */
+    top: 100%;                   /* Justo debajo del enlace */
+    left: 0;                     /* Alineado a la izquierda */
+    min-width: auto;            /* Ancho mínimo */
+    z-index: 999;                /* Se pone por encima de otros elementos */
+    border-radius: 0 0 6px 6px;  /* Bordes redondeados abajo */
+  }
+  
+  /* Estilo de cada opción dentro del submenú */
+  .dropdown-menu a {
+    margin: 0;
+    padding: 0.5em 1em;
+    color: white;
+    font-weight: normal;
+  }
+  
+  /* Efecto hover en el submenú */
+  .dropdown-menu a:hover {
+    background-color: #f0a131;  /* Fondo más claro al pasar el mouse */
+    color: #ffc107;             /* Texto dorado */
+  }
+  
+  /* Cuando el usuario pone el cursor encima del contenedor, se muestra el submenú */
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+   /* Estilo de los textos del menú */
+   .dropdown-menu p {
+    color: white;
+    margin: 0.5em 0;
+    }
+  
+  /* Ajustes para pantallas pequeñas como celulares */
+  @media (max-width: 768px) {
+    nav {
+      flex-direction: column;     /* Los enlaces se apilan verticalmente */
+      align-items: flex-start;    /* Alineados al inicio del nav */
+    }
+  
+    .dropdown-menu {
+      position: relative;         /* Ahora fluye con el contenido */
+      top: auto;
+      left: auto;
+    }
+  
+    nav a {
+      margin: 0.5em 0;            /* Espaciado vertical entre enlaces */
+    }
+   
+    
+  }
+
+/* =========================
+   Encabezado
+   ========================= */
+/* Estilo para el header que contiene el título */
+.encabezado {
+    background: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2em; /* Tamaño grande para destacar 
+    el título */
+    height: 40px;
+    text-align: center;
+    margin: 1em 0;
+    color: #e16a2a; /* Color temático */
+}
+
+/* =========================
+   Main: Contenedor principal
+   ========================= */
+/* Se centra el contenido vertical y horizontalmente en la pantalla */
+main {
+    display: flex;
+    align-items: center; /* Centrado vertical */
+    justify-content: center; /* Centrado horizontal */
+    min-height: calc(100vh - 80px); /* Asegura que main ocupe al menos el alto de la ventana menos el header (ajusta si el header cambia) */
+}
+
+/* =========================
+   Contenedor "Contenedor"
+   ========================= */
+/* Estilo del contenedor que agrupa el gráfico y el texto */
+.Contenedor {
+    background: linear-gradient(145deg, #a65836, #ffeae4); /* Fondo degradado cálido */
+    border-radius: 1.5em; /* Bordes redondeados */
+    width: 90%; /* Ocupa el 90% del ancho disponible */
+    max-width: 1700px; /* Ancho máximo */
+    height: 580px; /* Altura ajustable según contenido */
+    padding: 2.5em; /* Espacio interno amplio */
+    margin: 0.5em auto 2em auto; /* Margen superior reducido a 0.5em */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidad */
+    opacity: 0.95; /* Ligero efecto translúcido */
+    display: grid; /* Organiza el contenido en grid */
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales para la sección izquierda y derecha */
+    gap: 20px; /* Espacio entre columnas */
+}
+
+/* =========================
+   Sección Izquierda (Texto)
+   ========================= */
+#izquierda {
+    grid-column: 1; /* Ocupa la primera columna del grid */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#InformacionJ {
+    text-align: justify; /* Texto justificado para mayor legibilidad */
+    font-size: 1.5em; /* Tamaño de fuente mayor */
+    margin: 0 20px;
+    color: #fff; /* Texto blanco */
+}
+
+/* =========================
+   Sección Derecha (Gráfico y Título)
+   ========================= */
+#derecha {
+    grid-column: 2; /* Ocupa la segunda columna del grid */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#Jominychart {
+    /* Área del gráfico */
+    border: 2px solid rgb(228, 123, 17); /* Borde con color complementario */
+    border-radius: 6px; /* Bordes redondeados */
+    background-color: white !important; /* Fondo blanco para contraste */
+    width: 600px;  /* Ancho fijo (ajustable según necesidades) */
+    height: 450px; /* Altura fija */
+    margin-top: 15px; /* Espacio superior reducido */
+    margin-right: 35px;
+    opacity: 1 !important;
+    position: relative;
+}
+
+#Titulo-imagen {
+    text-align: center;
+    font-size: 2.5em; /* Tamaño destacado para el título del gráfico */
+    margin-top: 5px;
+    color: #990000; /* Color temático */
+}
+
+/* =========================
+   Botón (si se requiere)
+   ========================= */
+.boton {
+    display: block;
+    width: 40%;
+    margin: 1em auto;
+    padding: 12px 20px;
+    background-color: hsl(38, 59%, 46%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.boton:hover {
+    background-color: hsl(38, 59%, 40%);
+    transform: scale(1.05);
+}
+
+/* =========================
+   Toast (Notificación emergente)
+   ========================= */
+.toast {
+    text-align: center;
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    bottom: 40%; /* Posición desde el fondo */
+    left: 50%; /* Centrado horizontal */
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    z-index: 1000;
+    animation: fadeInOut 2s ease;
+}
+
+/* =========================
+   Animación para el Toast
+   ========================= */
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+    }
+    10% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    90% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+    }
+}
+
+/* =========================
+   Responsividad para pantallas pequeñas
+   ========================= */
+@media (max-width: 768px) {
+    .Contenedor {
+        grid-template-columns: 1fr; /* Una sola columna en móviles */
+        padding: 1.5em;
+    }
+    
+    #Jominychart {
+        width: 90%; /* Ancho ajustado para móviles */
+        height: auto;
+        margin: 20px auto;
+    }
+    
+    #Titulo-imagen {
+        font-size: 2em;
+    }
+}

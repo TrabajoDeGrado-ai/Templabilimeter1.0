@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>  
+    <meta charset='UTF-8'/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página web para el cálculo de la templabilidad, utilizando la norma ASTM A255 20a, se utilizará la composición del acero y el programa mostrará la curva Jominy para la composición dada.">
+    <meta name="keywords" content="tratamientos térmicos, ingeniería, metalúrgica, programación, desarrollo, ensayo Jominy, templabilidad, temple, composición química">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="cache-control" content="no-cache">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/sinBoroJominy.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Curva Jominy</title>
+</head>
+<body>
+    
+   <nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+    
+
+    <!-- Encabezado de la página -->
+    <header class="encabezado">
+        <h1>CURVA JOMINY</h1>
+    </header>
+    <!-- Contenedor principal que agrupa la información y el gráfico -->
+    <main>
+        <div class="Contenedor">
+            <!-- Sección izquierda: Mensaje informativo -->
+            <div id="izquierda">
+                <p id="InformacionJ">Cargando por favor espere....</p>
+            </div>
+            <!-- Sección derecha: Gráfico y título -->
+            <div id="derecha">
+                <div id="Jominychart"></div>
+                <p id="Titulo-imagen">PERFIL DE DUREZA</p>
+            </div>
+        </div>
+    </main>
+    <!-- Toast para notificaciones -->
+    <div id="toast" class="toast"></div>
+    <!-- Inclusión de Plotly para gráficos y scripts propios -->
+    <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist@2.27.0/plotly.min.js"></script>
+    <script type="module" src="datosLabScript/3main.js"></script>
+    <!-- <script type='module' src="JavaScript/Sin Boro/1avalidacionDatos.js" ></script> -->
+</body>
+</html>

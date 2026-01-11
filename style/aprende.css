@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('../Imagenes/fondo.png');
+}
+
+nav {
+    background-color: #e26709;
+    display: flex;
+    align-items: center;
+    padding: 0.5em 1em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1em;
+    font-weight: 500;
+    padding: 0.5em;
+}
+
+nav a:hover {
+    color: #ffc107;
+}
+
+.logo {
+    background-color: white;
+    border-radius: 1em;
+    margin-right: 2em;
+    padding: 0.2em;
+}
+
+.logo img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #ad5804;
+    top: 100%;
+    left: 0;
+    border-radius: 0 0 6px 6px;
+    z-index: 999;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 0.5em 1em;
+    color: white;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f0a131;
+    color: #ffc107;
+}
+
+.contenido-principal {
+    text-align: justify;
+    background: linear-gradient(145deg, #a65836, #ffeae4);
+    border-radius: 1.5em;
+    padding: 2.5em;
+    max-width: 900px;
+    margin: 2em auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+.contenido-principal h1 {
+    text-align: center;
+    color: #990000;
+    font-size: 2.4em;
+}
+
+.contenido-principal h2 {
+    color: #7a1c1c;
+    margin-top: 1.5em;
+}
+
+.contenido-principal ul {
+    max-width: 750px;
+    margin: 1.2em auto;
+}
+
+.contenido-principal ul li {
+    margin-bottom: 0.6em;
+}
+
+.figura {
+    text-align: center;
+    margin: 2em 0;
+}
+
+.figura img {
+    max-width: 100%;
+    border-radius: 1em;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.pie-figura {
+    font-size: 0.9em;
+    margin-top: 0.5em;
+    color: #444;
+}

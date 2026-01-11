@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset='UTF-8'/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página web para el cálculo de la templabilidad, utilizando la norma ASTM A255 20a, se utilizará la composición del acero y el programa mostrará el diagrama TT más parecido a la composición dada.">
+    <meta name="keywords" content="tratamientos térmicos, ingeniería, metalúrgica, programación, desarrollo, ensayo Jominy, templabilidad, temple, composición química">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="cache-control" content="no-cache">
+    <link rel="icon" href="Imagenes/iconoTemplabilimeter.ico" type="image/x-icon">
+    <link href="style/sinBoroDatos.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <title>Templabilimeter</title>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="Imagenes/iconoTemplabilimeter.ico" alt="Logo del programa" href="index.html">
+          </div>
+        <a href="index.html"><i class="fas fa-cogs"></i> Inicio </a> 
+
+        <div class="dropdown">
+          <a href="datosLab.html"><i class="fa-solid fa-hammer"></i> Datos de laboratorio</a>
+        </div>
+
+        <div class="dropdown">
+        <a href="#"><i class="fa-solid fa-fire"></i> Templabilidad ▾</a>
+        <div class="dropdown-menu">
+            <a href="sinBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ASB</a>
+            <a href="conBoroDatos.html"><i class="fa-solid fa-chart-line"></i> Hallar Di ACB</a>
+        </div>
+        </div>
+
+        <a href="validacionExp.html"><i class="fas fa-cogs"></i> Validación Experimental</a>
+
+        <div class="dropdown">
+        <a href="aprendeComoHacemos.html"><i class="fa-solid fa-chart-bar"></i> Aprende cómo lo hacemos </a>
+        </div>
+  
+      <a href="ayuda.html"><i class="fa-solid fa-question-circle"></i> Ayuda</a>
+      <div class="dropdown">
+        <a href="autores.html"><i class="fa-solid fa-users"></i> Autores</a>
+        
+        </div>
+    </nav>
+
+    
+    <header class="encabezado">
+        <h1>TEMPLABILIMETER</h1>
+    </header>
+    <main>
+        <div class="Pedir-datos">
+            <p>A continuación, podrá ingresar los datos de dureza (HRC) obtenidos del ensayo Jominy, lo que permitirá contruir el perfil de dureza y calcular la templabilid del acero.</p>
+            <form action="" class="Formulario-Composicion">
+                <!-- Se usa el atributo autocomplete para facilitar la experiencia -->
+                <input class="contenedor" type="number" step="0.01" name="uno" placeholder="1/16 in - 1.6 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="dos" placeholder="2/16 in - 3.2 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="tres" placeholder="3/16 in - 4.8 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="cuatro" placeholder="4/16 in - 6.35 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="cinco" placeholder="5/16 in - 8 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="seis" placeholder="6/16 in - 9.5 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="siete" placeholder="7/16 in - 11.1 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="ocho" placeholder="8/16 in - 12.7 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="nueve" placeholder="9/16 in - 14.2 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="diez" placeholder="10/16 in - 15.9 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="doce" placeholder="12/16 in - 19 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="catorce" placeholder="14/16 in - 22.2 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="dieciseis" placeholder="16/16 in - 25.4 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="dieciocho" placeholder="18/16 in - 28.6 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="veinte" placeholder="20/16 in - 31.8 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="veinticuatro" placeholder="24/16 in - 38.1 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="veintiocho" placeholder="28/16 in - 44.5 mm" autocomplete="off">
+                <input class="contenedor" type="number" step="0.01" name="treinta" placeholder="32/16 in - 50.8 mm" autocomplete="off">
+
+            </form>
+            <button class="boton" type="button">Calcular</button>
+        </div>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="datosLabScript/1main.js"></script>
+
+    <!-- <script type="module" src="sinBoroScript/1avalidacionDatos.js"></script> -->
+</body>
+</html>
